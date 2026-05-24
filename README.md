@@ -1,5 +1,5 @@
-<h1 align="center">Hi 👋, I'm Majji Pavan</h1>
-<h3 align="center">Aspiring AI Engineer | B.Tech CSE | Building Practical Systems</h3>
+<h1 align="center">Hi 👋, I'm Pavan Majji</h1>
+<h3 align="center">Aspiring AI Engineer | Final year B.Tech CSE | Building Practical Systems</h3>
 
 <p align="center">
   <a href="https://github.com/Pavan-Majji">
